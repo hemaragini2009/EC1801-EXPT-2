@@ -21,10 +21,12 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 14 04 58" src="https://github.com/user-attachments/assets/c76de6f5-2430-475f-96d4-d86bd6e2da43" />
+ <img width="1600" height="900" alt="Screenshot_07" src="https://github.com/user-attachments/assets/6b0e27f4-529d-4b30-9d15-aff7f889b4e5" />
+
 
 # **Test Bench Program**
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 14 04 58 (1)" src="https://github.com/user-attachments/assets/338b2597-93f1-484d-8956-ef33a76af389" />
+<img width="1600" height="900" alt="Screenshot_08" src="https://github.com/user-attachments/assets/e2048f59-79d8-4040-847e-1f5eef7e66a3" />
+
 
 
 
